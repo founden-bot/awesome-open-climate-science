@@ -185,6 +185,7 @@ While packages are not technically specific to AOCH science, they are so essenti
 - [Common Metadata Repository](http://cmr.earthdata.nasa.gov/search) - Search API for NASA's remote-sensed earth science metadata
 - [UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/datasets.php?area=phys&sort=nameUp) – Popular hub for machine learning datasets, featuring "physical sciences" data on air quality, ozone level detection, greenhouse gas concentrations, aquatic toxicity, and more
 - [National Data Buoy Center](https://www.ndbc.noaa.gov/) - The premier source of meteorological and oceanographic measurements for the marine environment.
+- [US Private Well-Water Testing Programs & Certified Laboratories](https://github.com/founden-bot/us-well-water-testing-labs) - Open CSV/JSON dataset (CC BY 4.0, [Zenodo DOI](https://doi.org/10.5281/zenodo.25785522)) of state drinking-water testing programs across all 50 US states + DC (with USGS domestic-well population and arsenic risk counts) and 232 officially verified state-certified residential water testing labs across 9 states.
 
 | ▲ [Top](#awesome-open-atmospheric-ocean-and-climate-science) |
 | --- |
